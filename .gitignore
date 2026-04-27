@@ -1,0 +1,169 @@
+# ============================================================
+# Project-private — DO NOT commit (especially on a public repo)
+# ============================================================
+
+# Claude Code / AI tooling artifacts
+CLAUDE.md
+.claude/
+.claude.json
+.cursor/
+.cursorrules
+.aider*
+.gemini/
+.antigravity*/
+
+# Course materials — instructor IP, do not redistribute
+MSML604/
+zaratan/
+*ProjectRequirements*.pdf
+*FinalSubmission*Guidelines*.pdf
+*Allocation*Detail*.pdf
+*Resource*Detail*.pdf
+
+# Personal / private working notes
+NOTES-private.md
+TODO-private.md
+scratchpad/
+
+# ============================================================
+# OS noise
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+*~
+
+# ============================================================
+# Editors / IDEs
+# ============================================================
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*.swn
+.project
+.pydevproject
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual envs
+venv/
+.venv/
+env/
+.env/
+envs/
+ENV/
+.python-version
+miniforge*/
+miniconda*/
+anaconda*/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Test / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+.cache/
+
+# ============================================================
+# HPC / Slurm / training output
+# ============================================================
+slurm-*.out
+slurm-*.err
+*.slurm.log
+logs/
+runs/
+checkpoints/
+ckpt/
+ckpts/
+wandb/
+mlruns/
+.neptune/
+tb_logs/
+tensorboard/
+lightning_logs/
+outputs/
+
+# Model artifacts (usually too large for git)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.bin
+*.safetensors
+*.onnx
+
+# Datasets — whitelist a small sample explicitly if needed
+data/
+datasets/
+*.npy
+*.npz
+*.parquet
+*.feather
+*.arrow
+*.hdf5
+
+# ============================================================
+# Secrets — NEVER commit
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
+config.local.*
+.netrc
+
+# ============================================================
+# LaTeX (if writing report in LaTeX)
+# ============================================================
+*.aux
+*.fls
+*.fdb_latexmk
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+*.lof
+*.lot
+*.pdf
+!report.pdf
